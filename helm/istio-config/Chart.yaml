@@ -1,0 +1,4 @@
+apiVersion: v2
+name: istio-config
+description: Istio Gateway and routing configuration
+version: 0.1.0
