@@ -1,0 +1,12 @@
+{
+  "name": "envoy-auth",
+  "version": "1.0.0",
+  "description": "External authorization service for Envoy ext_authz",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

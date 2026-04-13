@@ -1,0 +1,8 @@
+replicaCount: 1
+
+image:
+  repository: 870929855389.dkr.ecr.ap-northeast-2.amazonaws.com/cloud-infra-lab/envoy-auth
+  tag: latest
+  pullPolicy: Always
+
+port: 3001

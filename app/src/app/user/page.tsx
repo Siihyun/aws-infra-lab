@@ -4,19 +4,8 @@ export default async function UserPage() {
   const headerList = await headers();
   const userId = headerList.get("x-user-id");
 
-  if (!userId) {
-    return (
-      <div className="flex min-h-screen items-center justify-center bg-zinc-50 dark:bg-black">
-        <div className="text-center">
-          <h1 className="text-6xl font-bold text-red-500">401</h1>
-          <p className="mt-4 text-lg text-zinc-600 dark:text-zinc-400">
-            Unauthorized - x-user-id header is required
-          </p>
-        </div>
-      </div>
-    );
-  }
-
+  // Infrastructure (envoy-auth) handles authentication,
+  // so requests reaching here are already authenticated with x-user-id injected.
   return (
     <div className="flex min-h-screen items-center justify-center bg-zinc-50 dark:bg-black">
       <div className="rounded-lg border border-zinc-200 p-8 dark:border-zinc-800">

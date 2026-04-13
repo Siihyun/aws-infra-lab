@@ -1,0 +1,5 @@
+apiVersion: v2
+name: envoy-auth
+description: External authorization service for Envoy ext_authz
+version: 0.1.0
+appVersion: "1.0.0"

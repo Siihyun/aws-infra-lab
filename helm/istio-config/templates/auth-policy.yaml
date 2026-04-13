@@ -1,0 +1,15 @@
+apiVersion: security.istio.io/v1
+kind: AuthorizationPolicy
+metadata:
+  name: ext-authz
+  namespace: default
+spec:
+  action: CUSTOM
+  provider:
+    name: "envoy-auth"
+  rules:
+    - to:
+        - operation:
+            paths:
+              - "/api/*"
+              - "/user*"
